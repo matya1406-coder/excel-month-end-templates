@@ -3,6 +3,7 @@
 **Free to use — start with [`month-end-template.csv`](month-end-template.csv) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/b-m-u-excel-t-nh-n-cu-i-th-ng-v-sao-ch-p-4/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/b-m-u-excel-t-nh-n-cu-i-th-ng-v-sao-ch-p-4/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/excel-month-end-templates
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
