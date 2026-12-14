@@ -1,4 +1,13 @@
-# Bộ mẫu Excel: tính đến cuối tháng và sao chép bảng có ô gộp
+# Excel Month-End Templates — قوالب إكسل لنهاية الشهر
+
+**Free to use — start with [`month-end-template.csv`](month-end-template.csv) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/b-m-u-excel-t-nh-n-cu-i-th-ng-v-sao-ch-p-4/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/b-m-u-excel-t-nh-n-cu-i-th-ng-v-sao-ch-p-4/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 Đây là tài liệu dùng ngay để dựng mẫu trong Excel, kèm công thức, dữ liệu giả và quy trình thao tác. Tài liệu này không phải tệp XLSX hoặc PDF đã xuất.
 
